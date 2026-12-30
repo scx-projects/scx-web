@@ -103,7 +103,7 @@
         <scx-http-routing-x.version>0.10.1</scx-http-routing-x.version>
         <scx-websocket-x.version>0.10.1</scx-websocket-x.version>
         <scx-serialize.version>0.10.3</scx-serialize.version>
-        <testng.version>7.12.0</testng.version>
+        <testng.version>7.13.0</testng.version>
 
     </properties>
 
